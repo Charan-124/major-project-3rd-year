@@ -1,0 +1,17 @@
+# Exclude the dataset
+data/
+datasets/
+
+# Exclude large model files
+*.pt
+*.pth
+*.h5
+
+# Exclude environment and dependencies
+venv/
+node_modules/
+.env
+.env
+__pycache__/
+*.pyc
+ml_core/weights/

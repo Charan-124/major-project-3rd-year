@@ -1,0 +1,23 @@
+# Credentials
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Data & Weights (Too heavy for GitHub)
+data/
+ml_core/weights/*.pt
+
+# Temporary files
+temp_*
+*.wav
+*.mp3
+
+# React
+node_modules/
+build/
+.DS_Store
